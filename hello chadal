@@ -1,0 +1,12 @@
+
+#!/bin/bash
+
+# Script Name: chadal.sh
+
+echo "Hello, Chadal!"
+echo "Welcome to Shell Scripting."
+echo "Today is: $(date)"
+echo "Current user: $(whoami)"
+echo "Current directory: $(pwd)"
+
+echo "Script executed successfully!"
